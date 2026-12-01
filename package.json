@@ -1,0 +1,31 @@
+{
+  "name": "project-game",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "tsc --noEmit && tsc -p games/nox && tsc -p games/dont-trust-me && vite build && vite build --config games/nox/vite.config.ts && vite build --config games/dont-trust-me/vite.config.ts",
+    "check:levels": "node games/nox/scripts/check-levels.mjs",
+    "check:survival": "node games/nox/scripts/check-survival.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "dev:nox": "vite --config games/nox/vite.config.ts",
+    "dev:trust": "vite --config games/dont-trust-me/vite.config.ts",
+    "check:trust": "node games/dont-trust-me/scripts/check-game.mjs && node games/dont-trust-me/scripts/check-audio.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^5.2.6",
+    "@fontsource/inter": "^5.2.6",
+    "@react-three/fiber": "9.1.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "three": "0.176.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.2",
+    "@types/react-dom": "19.1.2",
+    "@types/three": "0.176.0",
+    "typescript": "5.8.3",
+    "vite": "6.3.5"
+  }
+}
