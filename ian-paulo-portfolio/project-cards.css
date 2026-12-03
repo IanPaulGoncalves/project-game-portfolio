@@ -1,7 +1,0 @@
-.skill-list span,.tag-row span{color:#414852;border-color:#c9ccc8;background:rgba(255,255,255,.34)}.project-actions{display:flex;flex-wrap:wrap;gap:0 19px}.project-actions .project-link{font-size:10px}.vyva-icon{width:88px;height:88px;margin:16px 0 28px;border:0;border-radius:17px;overflow:hidden;display:block;background:#0b1210}.vyva-icon img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
-@media(max-width:650px){.project-actions{gap:0 16px}.vyva-icon{width:84px;height:84px;margin:8px 0 22px}}
-
-/* Stack tags: stronger contrast and easier reading. */
-.skill-list span,.tag-row span{color:#303842;border-color:#b9bfbc}
-.skill-list span{font-size:10px;padding:8px 12px}
-.tag-row span{font-size:9px;padding:7px 9px}
